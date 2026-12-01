@@ -16,5 +16,5 @@ group :development, :test do
 
   gem 'simplecov', '~> 1.3', require: false
   gem 'simplecov-lcov', '~> 0.9', require: false
-  gem 'webmock', '~> 3.34', require: false
+  gem 'webmock', '~> 3.40', require: false
 end
